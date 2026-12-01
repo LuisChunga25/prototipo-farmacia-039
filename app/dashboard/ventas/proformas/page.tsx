@@ -849,7 +849,7 @@ const medicamentosPrueba: Record<string, any[]> = {
 const historialPrueba: Record<string, Receta[]> = {
     "76516872": [
         {
-            fecha: "10/09/2026",
+            fecha: "25/11/2026",
             seguro: "SIS",
             servicio: "CE",
             farmaco: "PARACETAMOL 500 MG TAB",
@@ -862,7 +862,7 @@ const historialPrueba: Record<string, Receta[]> = {
             farmacia: "Consultorios Externos",
         },
         {
-            fecha: "09/09/2026",
+            fecha: "24/11/2026",
             seguro: "SIS",
             servicio: "EM",
             farmaco: "AMOXICILINA 500 MG",
@@ -890,13 +890,13 @@ const historialPrueba: Record<string, Receta[]> = {
     ],
     "41877141": [
         {
-            fecha: "10/09/2026",
+            fecha: "30/11/2026",
             seguro: "PAGANTE",
             servicio: "EM",
             farmaco: "IBUPROFENO 400 MG",
             presentacion: "TAB",
             cantidad: 20,
-            indicacion: "1 cada 12 hrs por 2 días",
+            indicacion: "1 cada 12 hrs por 5 días",
             via: "Oral",
             diagnostico: "M151 - Artritis",
             medico: "BASOMBRIO VELASQUEZ JORGE",
