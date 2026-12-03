@@ -58,6 +58,7 @@ import {
     Receipt,
     Wallet,
     Banknote,
+    ChartNoAxesCombined,
 } from "lucide-react"
 import { ThemeToggle } from "./theme-toggle"
 import { useAlmacen } from "@/context/AlmacenContext"
@@ -537,6 +538,18 @@ export default function Sidebar() {
                             >
                                 <Banknote className="h-4 w-4" />
                                 <span>Notas de venta</span>
+                            </a>
+                            <a
+                                className={`flex items-center gap-3 px-3 py-2 text-sm font-medium rounded-md transition-colors ${pathname.startsWith("/dashboard/caja/reportes-caja")
+                                    ? "bg-blue-50 text-blue-700"
+                                    : "text-gray-700 hover:bg-gray-100 hover:text-gray-900"
+                                    }`}
+                                href="/dashboard/caja/reportes-caja"
+                                data-discover="true"
+                                aria-current="page"
+                            >
+                                <ChartNoAxesCombined className="h-4 w-4" />
+                                <span>Reportes</span>
                             </a>
                         </div>
                     </div>

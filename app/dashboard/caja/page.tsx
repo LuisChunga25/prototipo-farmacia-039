@@ -2,7 +2,7 @@
 import Link from "next/link"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card"
-import { ArrowLeft, Banknote, CreditCard, FileSpreadsheet, Package, Printer, RotateCcw, ShoppingCart, Wallet } from 'lucide-react'
+import { ArrowLeft, Banknote, ChartNoAxesCombined, CreditCard, FileSpreadsheet, Package, Printer, RotateCcw, ShoppingCart, Wallet } from 'lucide-react'
 import { useState, useEffect } from "react"
 
 export default function CajaPage() {
@@ -82,21 +82,21 @@ export default function CajaPage() {
           </Card>
         </Link>
 
-        {/*<Link href="/dashboard/farmacovigilancia/vacunas" className="block">
+        <Link href="/dashboard/caja/reportes-caja" className="block">
           <Card className="hospital-card h-full hover:border-primary cursor-pointer transition-colors">
             <CardHeader className="p-4">
               <CardTitle className="text-lg flex items-center gap-2">
-                <CreditCard className="h-5 w-5 text-primary" />
-                Vacunas
+                <ChartNoAxesCombined className="h-5 w-5 text-primary" />
+                Reportes
               </CardTitle>
             </CardHeader>
             <CardContent className="p-4 pt-0">
-              <CardDescription className="text-xs">Notificación de eventos supuestamente atribuidos a vacunas</CardDescription>
+              <CardDescription className="text-xs">Informes y análisis de datos relacionados con la gestión de la caja</CardDescription>
             </CardContent>
           </Card>
         </Link>
 
-        <Link href="/dashboard/farmacovigilancia/cartilla-medicamentos" className="block">
+        {/*<Link href="/dashboard/farmacovigilancia/cartilla-medicamentos" className="block">
           <Card className="hospital-card h-full hover:border-primary cursor-pointer transition-colors">
             <CardHeader className="p-4">
               <CardTitle className="text-lg flex items-center gap-2">
